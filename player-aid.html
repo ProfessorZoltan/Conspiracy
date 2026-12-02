@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conspiracy – Player Aid</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.h2{font-family:Cinzel,serif;font-weight:700;font-size:15px;letter-spacing:.06em;color:#6B1F24;margin:0 0 5px;padding-bottom:3px;border-bottom:1.5px solid #B8862B}
+.p{margin:0 0 4px}
+.ic{height:17px;vertical-align:-4px;margin:0 1px}
+.row{display:flex;gap:8px;align-items:center;margin:0 0 4px}
+.row img{flex:none;object-fit:contain}
+.b{font-weight:700}
+</style>
+<style>
+html{background:#5b5048}
+body{margin:0;padding:24px 0}
+.page{margin:0 auto;width:816px;box-shadow:0 2px 12px rgba(0,0,0,.4)}
+.nav{text-align:center;font:13px Inter,system-ui,sans-serif;margin:0 0 16px}
+.nav a{color:#F4EDE1;margin:0 10px}
+@page{size:letter;margin:0}
+@media print{html{background:none}body{padding:0}.page{box-shadow:none}.nav{display:none}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<div class="nav"><a href="index.html">Home</a><a href="player-aid.html">Player Aid</a><a href="setup-aid.html">Setup Aid</a></div>
+<div class="page"><div style="width:816px;height:1056px;box-sizing:border-box;padding:36px 40px 32px;background:#F4EDE1;color:#24160F;font-family:Inter,system-ui,sans-serif;font-size:12px;line-height:1.32;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid #6B1F24;padding-bottom:6px">
+<div>
+<div style="font-family:Cinzel,serif;font-weight:700;font-size:28px;letter-spacing:.08em;color:#6B1F24;line-height:1">CONSPIRACY · PLAYER AID</div>
+<div style="font-size:12px;color:#5A463A;margin-top:3px">Dune: Imperium — Uprising base game · all modules except Overthrow Mode</div>
+</div>
+<div style="background:#6B1F24;color:#F4EDE1;padding:5px 10px;border-radius:4px;font-size:12px;text-align:right;line-height:1.3"><span class="b">VP goal:</span> 11 (1–3 players)<br>10 (4 or 6 players)</div>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px;flex:1;min-height:0">
+<div style="display:flex;flex-direction:column;gap:9px">
+
+<div>
+<div class="h2">CONSPIRACY CARDS</div>
+<p class="p">Keep your 4 drafted cards face down, apart from your deck. Play one at any time on your turn, unless the card says otherwise.</p>
+<div class="row"><div style="flex:none;width:34px;text-align:center;font-weight:700;color:#1F4E8C">Spice</div><div><span class="b">Immediate effects only</span> (blue box): pay the spice, resolve, discard.</div></div>
+<div class="row"><img src="icons/cost3.png" style="width:34px;height:30px"><div><span class="b">Any ongoing effect:</span> return the <span class="b">flipped</span> chips shown to the box. Do any blue-box effect now; keep the card face up by your Leader all game.</div></div>
+<div class="row"><img src="icons/imperial_keep.png" style="width:34px;height:32px"><div><span class="b">Imperial Keep (once per game):</span> on a turn you sent an Agent to Arrakeen, return your Keep token to the box. Draw 3 cards, keep 1, put 2 on the bottom.</div></div>
+</div>
+
+<div>
+<div class="h2">CONSPIRACY CHIPS</div>
+<p class="p"><span class="b">Gain:</span> take a random chip from the bank, face up. <span class="b">Flip:</span> on your turn (or at Endgame), pay a chip's cost and turn it face down. Only flipped chips pay for cards.</p>
+<div class="row"><img src="icons/chip_res.png" style="width:46px;height:38px"><div>Pay <span class="b">1 water</span>, <span class="b">1 spice</span> or <span class="b">2 Solari</span> (as shown).</div></div>
+<div class="row"><img src="icons/chip_sword_pers.png" style="width:46px;height:30px"><div><span class="b">Reveal turn only:</span> spend 2 swords or 2 Persuasion.</div></div>
+<div class="row"><img src="icons/chip_start_sword.png" style="width:46px;height:30px"><div><span class="b">Starting chip, Reveal turn:</span> spend 1 sword, then gain 2 chips.</div></div>
+<div class="row"><img src="icons/chip_acq2.png" style="width:46px;height:34px"><div>Acquire 2 cards in one turn (not Intrigue). Cards used for one chip cannot flip another.</div></div>
+<div class="row"><img src="icons/chip_start_acq2.png" style="width:46px;height:34px"><div><span class="b">Starting chip:</span> same as above, then gain 2 chips.</div></div>
+<div class="row"><img src="icons/chip_troops.png" style="width:46px;height:30px"><div>Lose 2 troops (Conflict, garrison, or 1 from each).</div></div>
+</div>
+
+<div>
+<div class="h2">GRAFT</div>
+<p class="p">A Graft card is never played alone on an Agent turn: play exactly 2 cards (Graft + Graft, or Graft + a normal card). Use either card's Agent icon; both cards count as sending the Agent. Gain both cards' effects and the board space, in any order. "If grafted" effects trigger. Reveal Graft cards as usual.</p>
+</div>
+
+<div>
+<div class="h2">ONGOING AGENT BOX</div>
+<p class="p">An Agent box on a special background stays active from when the card is played until cleanup at the end of your Reveal turn.</p>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:9px">
+<div>
+<div class="h2">RAIDS · REVEAL TURN</div>
+<div class="row"><img src="icons/raid_backs.png" style="width:48px;height:24px"><div>Spend the swords shown on one of the 2 face-up raids, take its reward, and place it on the <span class="b">leftmost empty space</span> of your raid board (5 max).</div></div>
+<p class="p">Unspent swords go to the Conflict. Reveal a new token of the same type; refill an empty stack from that type's Stoneburner discards.</p>
+<div class="row"><img src="icons/raid_penalty.png" style="width:30px;height:30px"><div><span class="b">Penalty:</span> lose 1 Influence with a Faction of your choice (if you have any).</div></div>
+<div class="row"><img src="icons/raid_bonus.png" style="width:30px;height:30px"><div><span class="b">Bonus:</span> take an earlier raid's reward again, then flip that token face down (once per raid).</div></div>
+<div class="row"><img src="icons/foldspace_contract.png" style="width:30px;height:30px"><div><span class="b">Reward:</span> a contract (CHOAM Module) or 2 Solari (without CHOAM).</div></div>
+<p class="p"><span class="b">"Complete a raid"</span> (card effect): take an available raid without spending swords.</p>
+</div>
+
+<div>
+<div class="h2">STONEBURNER · ONCE PER GAME</div>
+<div class="row"><img src="icons/stoneburner.png" style="width:40px;height:28px"><div>On your turn, return it to the box for one or both effects, in either order:</div></div>
+<p class="p">• Replace the whole Imperium Row from the deck.<br>• Set aside both face-up raid tokens; reveal new ones.</p>
+</div>
+
+<div>
+<div class="h2">IMPERIAL EDICTS</div>
+<p class="p"><span class="b">Round Start:</span> after hands are drawn and Round Start effects resolve, reveal the top Edict.</p>
+<div class="row"><img src="icons/edict_imm.png" style="width:22px;height:34px"><div><span class="b">Immediate:</span> each player follows it. Choices start with the First Player, then clockwise.</div></div>
+<div class="row"><img src="icons/edict_ong.png" style="width:22px;height:34px"><div><span class="b">Ongoing:</span> changes the rules until the next round's Edict.</div></div>
+<div class="row"><img src="icons/edict_mis.png" style="width:22px;height:34px"><div><span class="b">Mission:</span> place beside the Imperium Row; reveal another Edict. Any player may complete it on an Agent or Reveal turn (one mission: Combat turn).</div></div>
+</div>
+
+<div>
+<div class="h2">CARD CLARIFICATIONS</div>
+<p class="p"><span class="b">Combat turn:</span> your turn to play a Combat Intrigue card; needs 1+ unit in the Conflict.<br>
+<span class="b">Betrayal:</span> swap one of your Spies with an opponent's.<br>
+<span class="b">Guild Negotiator:</span> lowers costs, not Influence needs.<br>
+<span class="b">Qizara Tafwid:</span> active at once; on each turn this round, pay 1 Solari to recruit 1 troop.<br>
+<span class="b">Hayt:</span> copying a Graft card needs a 2nd card from hand.<br>
+<span class="b">Unseen Hand:</span> may target a Faction where that opponent is at the top.</p>
+</div>
+</div>
+</div>
+
+<div style="border-top:1.5px solid #B8862B;padding-top:6px">
+<div style="font-family:Cinzel,serif;font-weight:700;font-size:13px;letter-spacing:.06em;color:#6B1F24;margin-bottom:4px">ICON GUIDE</div>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 16px">
+<div class="row"><img src="icons/consp_choose.png" style="width:24px;height:22px"><div>Gain a chip, or flip one free</div></div>
+<div class="row"><img src="icons/gain_chip.png" style="width:24px;height:22px"><div>Gain a random chip</div></div>
+<div class="row"><img src="icons/cost3.png" style="width:24px;height:22px"><div>Cost in flipped chips</div></div>
+<div class="row"><img src="icons/acquire.png" style="width:24px;height:26px"><div>Acquire a card (as a cost)</div></div>
+<div class="row"><img src="icons/discard.png" style="width:24px;height:26px"><div>Discard a card (not Intrigue)</div></div>
+<div class="row"><img src="icons/trash_intrigue.png" style="width:24px;height:26px"><div>Trash an Intrigue card from hand</div></div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>
